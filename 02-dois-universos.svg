@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" fill="none">
+  <title>Dois pequenos universos que se encontram</title>
+  <desc>Dois pequenos planetas, um com a pequena princesa e outro com um príncipe ao longe, ligados por uma constelação dourada.</desc>
+  <defs>
+    <radialGradient id="p2Left" cx="33%" cy="24%" r="80%">
+      <stop offset="0" stop-color="#fff5f8"/>
+      <stop offset=".34" stop-color="#f3c8db"/>
+      <stop offset=".7" stop-color="#d99ab9"/>
+      <stop offset="1" stop-color="#9b5c7d"/>
+    </radialGradient>
+    <radialGradient id="p2Right" cx="37%" cy="24%" r="82%">
+      <stop offset="0" stop-color="#fffaf8"/>
+      <stop offset=".36" stop-color="#f8e2e8"/>
+      <stop offset=".73" stop-color="#ebbfd0"/>
+      <stop offset="1" stop-color="#bd7c9d"/>
+    </radialGradient>
+    <radialGradient id="p2Halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f7dce8" stop-opacity=".78"/>
+      <stop offset=".62" stop-color="#efafcb" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#efafcb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p2Hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b42840"/>
+      <stop offset=".55" stop-color="#8a1026"/>
+      <stop offset="1" stop-color="#5c0a18"/>
+    </linearGradient>
+    <filter id="p2Wash" x="-28%" y="-28%" width="156%" height="156%">
+      <feTurbulence type="fractalNoise" baseFrequency=".011 .018" numOctaves="2" seed="22" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="p2Soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="p2Glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="p2LeftClip"><circle cx="262" cy="560" r="145"/></clipPath>
+    <clipPath id="p2RightClip"><circle cx="737" cy="351" r="118"/></clipPath>
+    <g id="p2Spark">
+      <path d="M0-12C1.4-3.8 3.8-1.4 12 0 3.8 1.4 1.4 3.8 0 12-1.4 3.8-3.8 1.4-12 0-3.8-1.4-1.4-3.8 0-12Z"/>
+    </g>
+    <g id="p2Star">
+      <path d="M0-5C.7-1.7 1.7-.7 5 0 1.7.7.7 1.7 0 5-.7 1.7-1.7.7-5 0-1.7-.7-.7-1.7 0-5Z"/>
+    </g>
+  </defs>
+
+  <!-- lavagens -->
+  <ellipse cx="820" cy="135" rx="250" ry="175" fill="#f7dce8" opacity=".84" filter="url(#p2Wash)"/>
+  <ellipse cx="105" cy="330" rx="205" ry="235" fill="#f9e5ee" opacity=".92" filter="url(#p2Wash)"/>
+  <ellipse cx="540" cy="770" rx="360" ry="160" fill="#efafcb" opacity=".18" filter="url(#p2Wash)"/>
+  <ellipse cx="550" cy="438" rx="205" ry="160" fill="#fff5f8" opacity=".64" filter="url(#p2Wash)"/>
+
+  <!-- estrelas -->
+  <g fill="#c49a58">
+    <use href="#p2Spark" transform="translate(155 147) scale(.63)" opacity=".56"/>
+    <use href="#p2Spark" transform="translate(902 672) scale(.42)" opacity=".45"/>
+    <use href="#p2Spark" transform="translate(839 165) scale(.31)" opacity=".46"/>
+    <use href="#p2Spark" transform="translate(220 730) scale(.38)" opacity=".5"/>
+    <use href="#p2Star" transform="translate(423 159)" opacity=".46"/>
+    <use href="#p2Star" transform="translate(607 200)" opacity=".36"/>
+    <use href="#p2Star" transform="translate(79 626)" opacity=".42"/>
+    <use href="#p2Star" transform="translate(814 529)" opacity=".5"/>
+    <use href="#p2Star" transform="translate(929 353)" opacity=".38"/>
+    <circle cx="338" cy="129" r="2.1" opacity=".46"/>
+    <circle cx="518" cy="117" r="1.7" opacity=".42"/>
+    <circle cx="904" cy="243" r="2" opacity=".44"/>
+    <circle cx="118" cy="498" r="1.8" opacity=".43"/>
+    <circle cx="623" cy="86" r="1.9" opacity=".38"/>
+  </g>
+
+  <!-- cometa -->
+  <path d="M764 60C805 114 848 152 903 178" stroke="#c49a58" stroke-width="1.5" stroke-linecap="round" opacity=".3" stroke-dasharray="1 8"/>
+  <use href="#p2Spark" transform="translate(905 180) scale(.34)" fill="#c49a58" opacity=".62"/>
+
+  <!-- órbitas -->
+  <ellipse cx="262" cy="560" rx="230" ry="74" fill="none" stroke="#c49a58" stroke-width="1.3" opacity=".35" stroke-dasharray="1 9" transform="rotate(-17 262 560)"/>
+  <ellipse cx="737" cy="351" rx="196" ry="62" fill="none" stroke="#c49a58" stroke-width="1.15" opacity=".32" stroke-dasharray="1 8" transform="rotate(15 737 351)"/>
+  <ellipse cx="530" cy="452" rx="370" ry="159" fill="none" stroke="#b86b96" stroke-width="1" opacity=".13" transform="rotate(-8 530 452)"/>
+
+  <!-- luzes dos planetas -->
+  <circle cx="262" cy="560" r="240" fill="url(#p2Halo)" opacity=".72"/>
+  <circle cx="737" cy="351" r="214" fill="url(#p2Halo)" opacity=".62"/>
+
+  <!-- planeta esquerdo -->
+  <circle cx="262" cy="560" r="145" fill="url(#p2Left)"/>
+  <g clip-path="url(#p2LeftClip)">
+    <g filter="url(#p2Wash)">
+      <ellipse cx="209" cy="500" rx="81" ry="42" fill="#fff8fb" opacity=".42"/>
+      <ellipse cx="320" cy="610" rx="94" ry="48" fill="#8d5574" opacity=".25"/>
+      <ellipse cx="194" cy="649" rx="76" ry="40" fill="#8d5574" opacity=".18"/>
+    </g>
+    <path d="M123 556C177 541 222 556 267 565C315 575 348 551 397 560" stroke="#8e5574" stroke-width="1.7" opacity=".3" stroke-linecap="round"/>
+    <path d="M142 624C193 606 241 620 292 630C339 638 370 625 398 634" stroke="#f7dce8" stroke-width="1.8" opacity=".3" stroke-linecap="round"/>
+    <ellipse cx="314" cy="506" rx="27" ry="10" fill="#8d5574" opacity=".18" transform="rotate(8 314 506)"/>
+    <ellipse cx="202" cy="675" rx="34" ry="12" fill="#79455f" opacity=".16"/>
+  </g>
+  <circle cx="262" cy="560" r="145" stroke="#8f5573" stroke-width="1.4" opacity=".4"/>
+  <path d="M137 511C166 438 212 417 262 417C317 416 363 451 385 519" stroke="#fff9fb" stroke-width="1.8" opacity=".28" stroke-linecap="round"/>
+
+  <!-- planeta direito -->
+  <circle cx="737" cy="351" r="118" fill="url(#p2Right)"/>
+  <g clip-path="url(#p2RightClip)">
+    <g filter="url(#p2Wash)">
+      <ellipse cx="700" cy="317" rx="71" ry="35" fill="#fffdfb" opacity=".52"/>
+      <ellipse cx="781" cy="397" rx="77" ry="37" fill="#a56686" opacity=".2"/>
+      <ellipse cx="699" cy="420" rx="56" ry="28" fill="#a56686" opacity=".15"/>
+    </g>
+    <path d="M624 348C663 337 694 349 731 355C768 361 794 348 842 356" stroke="#a96a89" stroke-width="1.4" opacity=".27" stroke-linecap="round"/>
+    <ellipse cx="780" cy="316" rx="20" ry="7" fill="#a56686" opacity=".16" transform="rotate(-10 780 316)"/>
+  </g>
+  <circle cx="737" cy="351" r="118" stroke="#a86686" stroke-width="1.2" opacity=".35"/>
+  <path d="M633 316C654 260 686 236 737 234C785 232 819 257 839 308" stroke="#fffdfb" stroke-width="1.6" opacity=".33" stroke-linecap="round"/>
+
+  <!-- constelação do encontro -->
+  <g>
+    <path d="M330 381C407 318 459 271 510 284C568 299 618 266 664 243" stroke="#c49a58" stroke-width="1.45" stroke-linecap="round" opacity=".5" stroke-dasharray="1 8"/>
+    <circle cx="330" cy="381" r="3" fill="#c49a58" opacity=".72"/>
+    <circle cx="414" cy="327" r="2.2" fill="#c49a58" opacity=".62"/>
+    <circle cx="510" cy="284" r="3.2" fill="#c49a58" opacity=".8"/>
+    <circle cx="590" cy="278" r="2.1" fill="#c49a58" opacity=".62"/>
+    <circle cx="664" cy="243" r="2.7" fill="#c49a58" opacity=".72"/>
+    <circle cx="510" cy="284" r="26" fill="#fff5f8" opacity=".38" filter="url(#p2Glow)"/>
+    <use href="#p2Spark" transform="translate(510 284) scale(.73)" fill="#f4d99e" opacity=".95"/>
+    <use href="#p2Spark" transform="translate(414 327) scale(.3)" fill="#c49a58" opacity=".62"/>
+    <use href="#p2Spark" transform="translate(590 278) scale(.25)" fill="#c49a58" opacity=".58"/>
+  </g>
+
+  <!-- pequena princesa -->
+  <g>
+    <ellipse cx="270" cy="419" rx="44" ry="7" fill="#72435a" opacity=".22" filter="url(#p2Soft)"/>
+    <g transform="translate(270 323) scale(1.64)">
+      <!-- cabelo discreto atrás: copa e queda nas costas -->
+      <path d="M0-19C-10-21-18-15-19-7C-23 1-19 8-20 15C-22 23-17 30-19 38C-20 45-16 51-11 48C-7 54-2 50 0 46C4 52 10 52 12 45C19 47 21 39 18 33C23 25 18 19 20 12C23 4 19-3 20-9C19-16 10-21 0-19Z" fill="#8a1026"/>
+      <path d="M-15-5C-18 7-16 18-17 29C-18 37-16 45-12 48" fill="none" stroke="#5c0a18" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M15-5C18 7 16 18 17 29C18 37 16 43 12 45" fill="none" stroke="#b42840" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M-9-16C-4-19 4-19 9-15" fill="none" stroke="#d04b5c" stroke-width="1.2" opacity=".65" stroke-linecap="round"/>
+      <path d="M-7 44L-11 58M7 44L11 58" stroke="#5d3044" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M-15 58C-12 58-9 58-6 58M9 58C12 58 15 58 18 58" stroke="#4a2836" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M-11 12C-15 17-16 24-15 30C-20 36-24 42-25 47C-13 50-5 51 3 50C12 49 20 47 24 44C23 39 19 33 14 29C15 22 14 15 11 11C4 7-4 7-11 12Z" fill="#7b4159"/>
+      <path d="M-10 13C-13 19-13 25-12 31C-16 37-19 42-20 46C-13 48-5 49 0 48C-2 39-2 27-1 17C-4 14-7 13-10 13Z" fill="#8e4f6a" opacity=".4"/>
+      <path d="M-15 30C-7 34 6 34 14 30" stroke="#efd7a3" stroke-width="1.3" opacity=".75"/>
+      <path d="M-25 47C-13 50-5 51 3 50C12 49 20 47 24 44" stroke="#5d3044" stroke-width="1" opacity=".4"/>
+      <path d="M-14 19C-20 22-25 26-27 29M14 19C20 22 25 25 27 27" stroke="#7b4159" stroke-width="5.4" stroke-linecap="round"/>
+      <circle cx="-27" cy="29" r="2.6" fill="#f2cfb3"/>
+      <circle cx="27" cy="27" r="2.6" fill="#f2cfb3"/>
+      <path d="M-5 12C-5 16 5 16 5 12" fill="#f2cfb3"/>
+      <circle cx="0" cy="0" r="15" fill="#f2cfb3"/>
+      <!-- mechas finas caindo nos ombros -->
+      <path d="M-2-16C-8-16-13-12-14-7C-15-2-11 0-8-2C-6-4-5-8-2-10C1-12 4-12 6-11C5-14 2-16-2-16Z" fill="#8a1026"/>
+      <path d="M2-16C8-16 13-12 14-7C15-2 11 0 8-2C6-4 5-8 2-10C-1-12-4-12-6-11C-5-14-2-16 2-16Z" fill="#8a1026"/>
+      <!-- mechinhas da testa -->
+      <path d="M-7-15C-12-11-13-6-10-3C-8-1-6-4-5-7C-3-11 1-13 5-13C1-16-3-17-7-15Z" fill="url(#p2Hair)"/>
+      <path d="M-1-13C3-15 8-13 10-9C12-6 11-3 9-2C7-1 6-5 4-8C2-10 0-11-3-11Z" fill="url(#p2Hair)"/>
+      <path d="M-6-13C-2-15.5 2-15.5 6-13" stroke="#c43a52" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+      <!-- pintinha discreta no canto esquerdo da bochecha -->
+      <circle cx="7.5" cy="6" r=".65" fill="#5e2b34" opacity=".8"/>
+      <!-- tiara dourada -->
+      <path d="M-7 -9C-4 -10.5 4 -10.5 7 -9" stroke="#efd7a3" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M-7 -9L-4.5 -13.5L-1.5 -10.5L0 -14.5L1.5 -10.5L4.5 -13.5L7 -9" stroke="#efd7a3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="-11.5" r="1.2" fill="#fff5f8" stroke="#c49a58" stroke-width=".4"/>
+    </g>
+  </g>
+
+  <!-- príncipe ao longe -->
+  <g>
+    <ellipse cx="737" cy="277" rx="30" ry="5" fill="#7d4a64" opacity=".18" filter="url(#p2Soft)"/>
+    <path d="M728 239L725 274M748 239L751 274" stroke="#4f3547" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M719 274C722 274 725 274 728 274M748 274C751 274 754 274 757 274" stroke="#3e2838" stroke-width="3" stroke-linecap="round"/>
+    <path d="M721 208C716 220 718 232 725 241L751 241C758 231 760 219 756 208C746 202 731 202 721 208Z" fill="#5c3b4e"/>
+    <path d="M724 210C720 221 722 232 727 240L736 240C733 229 733 218 735 209Z" fill="#6d4860" opacity=".55"/>
+    <path d="M722 214C713 220 708 228 707 235" stroke="#5c3b4e" stroke-width="5" stroke-linecap="round"/>
+    <path d="M756 214C764 220 768 227 769 234" stroke="#5c3b4e" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="707" cy="235" r="3.2" fill="#f2cfb3"/>
+    <circle cx="769" cy="234" r="3.2" fill="#f2cfb3"/>
+    <circle cx="738" cy="182" r="18" fill="#f2cfb3"/>
+    <path d="M720 183C716 166 726 154 738 156C750 152 763 163 757 184C753 173 748 171 740 177C733 171 726 174 720 183Z" fill="#4a303f"/>
+    <path d="M724 176C730 168 738 166 745 170" stroke="#6a4557" stroke-width="1.2" stroke-linecap="round" opacity=".6"/>
+    <path d="M728 168C732 165 744 165 748 168" stroke="#efd7a3" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M730 168L733 163L736 166L738 161L740 166L743 163L746 168" stroke="#efd7a3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="738" cy="165" r="1" fill="#fff5f8" stroke="#c49a58" stroke-width=".4"/>
+  </g>
+
+  <!-- pequenos elementos flutuantes -->
+  <g>
+    <ellipse cx="566" cy="728" rx="31" ry="24" fill="#dca0c0" opacity=".68" transform="rotate(18 566 728)"/>
+    <ellipse cx="566" cy="728" rx="48" ry="12" fill="none" stroke="#c49a58" stroke-width="1" opacity=".28" transform="rotate(18 566 728)"/>
+    <circle cx="557" cy="723" r="4" fill="#fff5f8" opacity=".56"/>
+    <circle cx="875" cy="480" r="6" fill="#f4d99e" opacity=".45" filter="url(#p2Glow)"/>
+    <circle cx="159" cy="710" r="2.2" fill="#fff9fb" opacity=".58"/>
+    <circle cx="470" cy="219" r="1.7" fill="#fff9fb" opacity=".52"/>
+  </g>
+</svg>

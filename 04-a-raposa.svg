@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" fill="none">
+  <title>A pequena princesa e a raposa</title>
+  <desc>A pequena princesa e a raposa sentados em dunas rosadas, diante de um pôr do sol suave.</desc>
+  <defs>
+    <linearGradient id="p4Sky" x1="500" y1="0" x2="500" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7dce8"/>
+      <stop offset=".46" stop-color="#f9e4ea"/>
+      <stop offset=".74" stop-color="#f5cfd9"/>
+      <stop offset="1" stop-color="#efb5c8"/>
+    </linearGradient>
+    <radialGradient id="p4Sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff8e8"/>
+      <stop offset=".45" stop-color="#f9e4c7"/>
+      <stop offset=".78" stop-color="#f1c4c2"/>
+      <stop offset="1" stop-color="#e9a6b9"/>
+    </radialGradient>
+    <radialGradient id="p4SunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff4e2" stop-opacity=".85"/>
+      <stop offset=".52" stop-color="#f5cfc0" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#efafcb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p4DuneBack" x1="500" y1="600" x2="500" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eab7c9"/>
+      <stop offset="1" stop-color="#dc94b2"/>
+    </linearGradient>
+    <linearGradient id="p4DuneMid" x1="500" y1="650" x2="500" y2="870" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dc95b2"/>
+      <stop offset="1" stop-color="#c47c9d"/>
+    </linearGradient>
+    <linearGradient id="p4DuneFront" x1="500" y1="740" x2="500" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b96d90"/>
+      <stop offset="1" stop-color="#9e5878"/>
+    </linearGradient>
+    <linearGradient id="p4Hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b42840"/>
+      <stop offset=".55" stop-color="#8a1026"/>
+      <stop offset="1" stop-color="#5c0a18"/>
+    </linearGradient>
+    <filter id="p4Wash" x="-28%" y="-28%" width="156%" height="156%">
+      <feTurbulence type="fractalNoise" baseFrequency=".011 .016" numOctaves="2" seed="44" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="p4Soft" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+    <filter id="p4Tiny" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <g id="p4Spark">
+      <path d="M0-11C1.3-3.5 3.5-1.3 11 0 3.5 1.3 1.3 3.5 0 11-1.3 3.5-3.5 1.3-11 0-3.5-1.3-1.3-3.5 0-11Z"/>
+    </g>
+    <g id="p4Star">
+      <path d="M0-4.6C.6-1.5 1.5-.6 4.6 0 1.5.6.6 1.5 0 4.6-.6 1.5-1.5.6-4.6 0-1.5-.6-.6-1.5 0-4.6Z"/>
+    </g>
+  </defs>
+
+  <!-- céu -->
+  <ellipse cx="194" cy="139" rx="285" ry="195" fill="#f7dce8" opacity=".9" filter="url(#p4Wash)"/>
+  <ellipse cx="850" cy="212" rx="260" ry="170" fill="#fae6ed" opacity=".82" filter="url(#p4Wash)"/>
+  <ellipse cx="508" cy="358" rx="340" ry="260" fill="#f9e4d8" opacity=".38" filter="url(#p4Soft)"/>
+
+  <!-- estrelas discretas -->
+  <g fill="#c49a58">
+    <use href="#p4Spark" transform="translate(132 112) scale(.52)" opacity=".48"/>
+    <use href="#p4Spark" transform="translate(861 118) scale(.38)" opacity=".42"/>
+    <use href="#p4Star" transform="translate(347 109)" opacity=".38"/>
+    <use href="#p4Star" transform="translate(693 91)" opacity=".4"/>
+    <use href="#p4Star" transform="translate(904 306)" opacity=".34"/>
+    <use href="#p4Star" transform="translate(83 317)" opacity=".3"/>
+    <circle cx="245" cy="203" r="1.9" opacity=".36"/>
+    <circle cx="766" cy="180" r="1.6" opacity=".34"/>
+    <circle cx="553" cy="126" r="1.8" opacity=".32"/>
+  </g>
+
+  <!-- sol -->
+  <circle cx="536" cy="372" r="210" fill="url(#p4SunGlow)"/>
+  <circle cx="536" cy="372" r="116" fill="url(#p4Sun)"/>
+  <circle cx="536" cy="372" r="147" stroke="#f8e6d2" stroke-width="1" opacity=".34"/>
+  <circle cx="536" cy="372" r="177" stroke="#f8e6d2" stroke-width="1" opacity=".16"/>
+
+  <!-- constelação do vínculo -->
+  <g>
+    <path d="M399 298C449 265 490 267 528 294C570 324 602 325 638 303" stroke="#c49a58" stroke-width="1.1" stroke-linecap="round" opacity=".35"/>
+    <circle cx="399" cy="298" r="2.4" fill="#c49a58" opacity=".55"/>
+    <circle cx="528" cy="294" r="2.1" fill="#c49a58" opacity=".5"/>
+    <circle cx="638" cy="303" r="2.6" fill="#c49a58" opacity=".56"/>
+    <use href="#p4Spark" transform="translate(528 294) scale(.34)" fill="#efd7a3" opacity=".8"/>
+  </g>
+
+  <!-- pássaros -->
+  <g stroke="#8e5870" stroke-width="1.4" stroke-linecap="round" opacity=".4">
+    <path d="M751 267C758 261 763 261 769 267C775 261 781 261 788 267"/>
+    <path d="M799 241C805 236 810 236 815 241C820 236 825 236 830 241"/>
+    <path d="M714 229C719 225 723 225 727 229C732 225 736 225 740 229"/>
+  </g>
+
+  <!-- dunas do fundo -->
+  <path d="M0 607C93 588 185 584 269 605C378 632 451 646 543 618C634 590 715 581 808 606C882 626 945 626 1000 609V900H0Z" fill="url(#p4DuneBack)" opacity=".82"/>
+  <path d="M0 659C103 629 199 632 292 660C389 689 463 687 548 662C647 633 746 620 845 658C905 681 957 677 1000 663V900H0Z" fill="url(#p4DuneMid)"/>
+  <path d="M0 751C73 727 151 724 236 747C343 776 420 795 521 766C637 733 721 718 819 749C884 770 944 770 1000 754V900H0Z" fill="url(#p4DuneFront)"/>
+
+  <!-- linhas de vento nas dunas -->
+  <g stroke="#fff5f8" stroke-width="1.4" stroke-linecap="round" opacity=".24">
+    <path d="M104 795C216 775 304 786 405 803"/>
+    <path d="M666 789C746 770 837 775 941 791"/>
+    <path d="M251 850C382 825 520 837 654 851"/>
+  </g>
+  <g stroke="#8f5470" stroke-width="1.2" stroke-linecap="round" opacity=".2">
+    <path d="M86 699C190 681 278 689 356 705"/>
+    <path d="M720 700C803 686 892 691 958 704"/>
+  </g>
+
+  <!-- pequena princesa sentada -->
+  <g>
+    <ellipse cx="435" cy="681" rx="61" ry="10" fill="#714258" opacity=".22" filter="url(#p4Tiny)"/>
+    <!-- cabelo discreto atrás: copa e queda nas costas -->
+    <g transform="translate(431 565) scale(1.533)">
+      <path d="M0-19C-10-21-18-15-19-7C-23 1-19 8-20 15C-22 23-17 30-19 38C-20 45-16 51-11 48C-7 54-2 50 0 46C4 52 10 52 12 45C19 47 21 39 18 33C23 25 18 19 20 12C23 4 19-3 20-9C19-16 10-21 0-19Z" fill="#8a1026"/>
+      <path d="M-15-5C-18 7-16 18-17 29C-18 37-16 45-12 48" fill="none" stroke="#5c0a18" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M15-5C18 7 16 18 17 29C18 37 16 43 12 45" fill="none" stroke="#b42840" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M-9-16C-4-19 4-19 9-15" fill="none" stroke="#d04b5c" stroke-width="1.2" opacity=".65" stroke-linecap="round"/>
+    </g>
+    <!-- pernas e sapatos -->
+    <path d="M420 642L458 658L474 678" stroke="#5d3044" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M428 646L464 670L480 670" stroke="#4a2836" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M470 678C476 680 484 680 490 677" stroke="#3e2838" stroke-width="5" stroke-linecap="round"/>
+    <path d="M477 670C483 672 490 671 495 668" stroke="#3e2838" stroke-width="4.6" stroke-linecap="round"/>
+    <!-- vestido ameixa esvoaçado -->
+    <path d="M414 588C406 602 405 620 412 636C402 642 392 652 389 662C406 670 430 674 452 669C470 665 484 656 489 646C478 640 466 636 456 634C458 618 453 600 447 588C437 581 423 581 414 588Z" fill="#7b4159"/>
+    <path d="M415 590C409 604 409 619 414 632C406 639 399 648 396 658C408 663 422 666 436 665C430 650 426 630 428 610C426 598 423 590 420 587Z" fill="#8e4f6a" opacity=".4"/>
+    <path d="M413 616C426 620 442 619 452 614" stroke="#efd7a3" stroke-width="1.5" opacity=".75"/>
+    <path d="M389 662C406 670 430 674 452 669C470 665 484 656 489 646" stroke="#5d3044" stroke-width="1.2" opacity=".4"/>
+    <!-- braços -->
+    <path d="M414 606C400 613 390 628 389 644" stroke="#7b4159" stroke-width="8" stroke-linecap="round"/>
+    <path d="M447 604C457 616 462 628 463 640" stroke="#7b4159" stroke-width="7" stroke-linecap="round"/>
+    <path d="M389 644C386 648 388 651 392 653" stroke="#f2cfb3" stroke-width="4.6" stroke-linecap="round"/>
+    <path d="M463 640C466 644 465 648 461 650" stroke="#f2cfb3" stroke-width="4.4" stroke-linecap="round"/>
+    <!-- rosto sem feições, cabelo e pintinha -->
+    <g transform="translate(431 565) scale(1.533)">
+      <path d="M-5 12C-5 16 5 16 5 12" fill="#f2cfb3"/>
+      <circle cx="0" cy="0" r="15" fill="#f2cfb3"/>
+      <!-- mechas finas caindo nos ombros -->
+      <path d="M-2-16C-8-16-13-12-14-7C-15-2-11 0-8-2C-6-4-5-8-2-10C1-12 4-12 6-11C5-14 2-16-2-16Z" fill="#8a1026"/>
+      <path d="M2-16C8-16 13-12 14-7C15-2 11 0 8-2C6-4 5-8 2-10C-1-12-4-12-6-11C-5-14-2-16 2-16Z" fill="#8a1026"/>
+      <!-- mechinhas da testa -->
+      <path d="M-7-15C-12-11-13-6-10-3C-8-1-6-4-5-7C-3-11 1-13 5-13C1-16-3-17-7-15Z" fill="url(#p4Hair)"/>
+      <path d="M-1-13C3-15 8-13 10-9C12-6 11-3 9-2C7-1 6-5 4-8C2-10 0-11-3-11Z" fill="url(#p4Hair)"/>
+      <path d="M-6-13C-2-15.5 2-15.5 6-13" stroke="#c43a52" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+      <!-- pintinha discreta no canto esquerdo da bochecha -->
+      <circle cx="7.5" cy="6" r=".65" fill="#5e2b34" opacity=".8"/>
+      <!-- tiara dourada -->
+      <path d="M-7 -9C-4 -10.5 4 -10.5 7 -9" stroke="#efd7a3" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M-7 -9L-4.5 -13.5L-1.5 -10.5L0 -14.5L1.5 -10.5L4.5 -13.5L7 -9" stroke="#efd7a3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="-11.5" r="1.2" fill="#fff5f8" stroke="#c49a58" stroke-width=".4"/>
+    </g>
+  </g>
+
+  <!-- raposa -->
+  <g>
+    <ellipse cx="658" cy="681" rx="72" ry="10" fill="#714258" opacity=".2" filter="url(#p4Tiny)"/>
+    <path d="M674 627C710 630 739 649 749 666C753 676 744 684 733 680C712 672 691 672 671 683L648 683C644 661 651 639 674 627Z" fill="#a95f50"/>
+    <path d="M712 668C732 671 743 679 746 686C738 691 721 692 709 686Z" fill="#f4dcc5"/>
+    <path d="M631 609C620 629 621 655 637 672L672 672C681 650 675 624 660 606C648 596 640 596 631 609Z" fill="#a95f50"/>
+    <path d="M638 621C632 635 635 654 643 665L659 665C665 650 661 635 655 621C650 614 643 614 638 621Z" fill="#f4dcc5"/>
+    <path d="M626 577C625 558 637 544 652 544C668 544 680 559 677 579C675 597 664 606 651 606C638 606 628 596 626 577Z" fill="#a95f50"/>
+    <path d="M630 550L617 517C616 514 619 511 622 513L650 538Z" fill="#a95f50"/>
+    <path d="M655 537L673 509C675 506 678 507 678 511L676 551Z" fill="#a95f50"/>
+    <path d="M631 544L623 523C629 524 638 532 643 540Z" fill="#cf8d82"/>
+    <path d="M661 539L671 517C665 520 659 528 656 537Z" fill="#cf8d82"/>
+    <path d="M628 579C620 582 613 587 608 592C616 596 625 596 633 593Z" fill="#f4dcc5"/>
+    <path d="M609 592C604 593 601 596 602 599C608 600 613 598 617 596Z" fill="#5d394a"/>
+    <path d="M628 574C633 575 636 578 635 581C631 583 627 581 626 578Z" fill="#4d2f3e"/>
+    <path d="M647 574C651 575 653 578 652 581C648 582 644 580 644 577Z" fill="#4d2f3e"/>
+    <path d="M622 579C624 580 626 581 625 583" stroke="#704352" stroke-width="1.1" opacity=".6" stroke-linecap="round"/>
+    <path d="M649 603C648 620 650 636 654 650" stroke="#8c4e48" stroke-width="7" stroke-linecap="round"/>
+    <path d="M670 613C672 631 673 650 669 666" stroke="#8c4e48" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M661 666C667 670 676 670 681 667" stroke="#8c4e48" stroke-width="5" stroke-linecap="round"/>
+    <path d="M673 665C679 669 687 669 692 666" stroke="#8c4e48" stroke-width="5" stroke-linecap="round"/>
+    <path d="M652 605C657 607 662 609 666 614" stroke="#7f4649" stroke-width="1.2" opacity=".4" stroke-linecap="round"/>
+  </g>
+
+  <!-- pequenos tufos de capim -->
+  <g stroke="#8e6271" stroke-width="1.5" stroke-linecap="round" opacity=".55">
+    <path d="M284 683C279 669 279 660 282 650"/>
+    <path d="M289 683C291 669 296 660 303 654"/>
+    <path d="M293 683C296 673 302 667 309 665"/>
+    <path d="M783 690C779 678 779 669 782 661"/>
+    <path d="M788 690C791 676 796 668 804 663"/>
+    <path d="M792 690C796 681 801 677 807 675"/>
+    <path d="M547 714C543 702 543 694 546 687"/>
+    <path d="M552 714C555 702 560 695 567 691"/>
+  </g>
+  <g stroke="#efd7a3" stroke-width="1.2" stroke-linecap="round" opacity=".4">
+    <path d="M160 796C156 783 157 773 161 765"/>
+    <path d="M165 796C168 785 173 777 180 772"/>
+    <path d="M879 808C875 795 877 785 882 778"/>
+    <path d="M884 808C887 798 892 791 898 787"/>
+  </g>
+
+  <!-- partículas de luz -->
+  <g fill="#fff9fb">
+    <circle cx="602" cy="326" r="2" opacity=".55"/>
+    <circle cx="462" cy="347" r="1.6" opacity=".45"/>
+    <circle cx="790" cy="398" r="1.7" opacity=".42"/>
+    <circle cx="269" cy="414" r="1.4" opacity=".35"/>
+    <circle cx="571" cy="535" r="1.4" opacity=".4"/>
+  </g>
+  <use href="#p4Spark" transform="translate(711 455) scale(.24)" fill="#efd7a3" opacity=".52"/>
+</svg>

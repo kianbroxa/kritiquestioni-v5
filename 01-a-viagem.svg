@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" fill="none">
+  <title>A pequena princesa em seu pequeno planeta</title>
+  <desc>Ilustração em aquarela rosada de um pequeno asteroide, a pequena princesa, uma tulipa e um céu estrelado.</desc>
+  <defs>
+    <radialGradient id="p1Halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f7dce8" stop-opacity=".9"/>
+      <stop offset=".6" stop-color="#efafcb" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#efafcb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p1Planet" cx="37%" cy="25%" r="82%">
+      <stop offset="0" stop-color="#fff5f8"/>
+      <stop offset=".31" stop-color="#f7dce8"/>
+      <stop offset=".66" stop-color="#e6a8c4"/>
+      <stop offset="1" stop-color="#ad6388"/>
+    </radialGradient>
+    <linearGradient id="p1Hair" x1="480" y1="310" x2="530" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b42840"/>
+      <stop offset=".56" stop-color="#8a1026"/>
+      <stop offset="1" stop-color="#5c0a18"/>
+    </linearGradient>
+    <radialGradient id="p1Asteroid" cx="34%" cy="22%" r="77%">
+      <stop offset="0" stop-color="#f2c6d8"/>
+      <stop offset=".72" stop-color="#d994b5"/>
+      <stop offset="1" stop-color="#b86b96"/>
+    </radialGradient>
+    <filter id="p1Wash" x="-25%" y="-25%" width="150%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency=".012 .02" numOctaves="2" seed="12" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="13" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="p1Soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="p1TinyBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+    <clipPath id="p1PlanetClip">
+      <circle cx="500" cy="650" r="205"/>
+    </clipPath>
+    <g id="p1Spark">
+      <path d="M0-12C1.4-3.8 3.8-1.4 12 0 3.8 1.4 1.4 3.8 0 12-1.4 3.8-3.8 1.4-12 0-3.8-1.4-1.4-3.8 0-12Z"/>
+    </g>
+    <g id="p1Star">
+      <path d="M0-6C.8-1.9 1.9-.8 6 0 1.9.8.8 1.9 0 6-.8 1.9-1.9.8-6 0-1.9-.8-.8-1.9 0-6Z"/>
+    </g>
+  </defs>
+
+  <!-- lavagens de aquarela -->
+  <ellipse cx="770" cy="190" rx="276" ry="188" fill="#f7dce8" opacity=".87" filter="url(#p1Wash)"/>
+  <ellipse cx="154" cy="660" rx="282" ry="214" fill="#f9e3ed" opacity=".9" filter="url(#p1Wash)"/>
+  <ellipse cx="884" cy="700" rx="183" ry="150" fill="#efafcb" opacity=".22" filter="url(#p1Wash)"/>
+  <ellipse cx="283" cy="118" rx="148" ry="90" fill="#fff5f8" opacity=".8" filter="url(#p1Wash)"/>
+
+  <!-- estrelas e constelações -->
+  <g fill="#c49a58">
+    <use href="#p1Spark" transform="translate(137 160) scale(.83)" opacity=".65"/>
+    <use href="#p1Spark" transform="translate(860 112) scale(.58)" opacity=".58"/>
+    <use href="#p1Spark" transform="translate(795 335) scale(.44)" opacity=".52"/>
+    <use href="#p1Spark" transform="translate(257 388) scale(.36)" opacity=".45"/>
+    <use href="#p1Star" transform="translate(104 326)" opacity=".55"/>
+    <use href="#p1Star" transform="translate(190 245)" opacity=".42"/>
+    <use href="#p1Star" transform="translate(904 474)" opacity=".5"/>
+    <use href="#p1Star" transform="translate(730 90)" opacity=".68"/>
+    <use href="#p1Star" transform="translate(382 132)" opacity=".38"/>
+    <circle cx="324" cy="184" r="2.2" opacity=".52"/>
+    <circle cx="656" cy="142" r="1.8" opacity=".48"/>
+    <circle cx="929" cy="282" r="2.3" opacity=".44"/>
+    <circle cx="78" cy="466" r="2" opacity=".46"/>
+    <circle cx="847" cy="564" r="1.8" opacity=".4"/>
+    <circle cx="210" cy="82" r="1.7" opacity=".42"/>
+  </g>
+  <g stroke="#c49a58" stroke-width="1.15" stroke-linecap="round" opacity=".42">
+    <path d="M104 326 190 245 257 293 324 255"/>
+    <path d="M730 90 795 160 860 112"/>
+    <path d="M782 465 847 564 929 531" stroke-dasharray="1 7"/>
+  </g>
+  <circle cx="257" cy="293" r="2.4" fill="#c49a58" opacity=".55"/>
+  <circle cx="324" cy="255" r="2" fill="#c49a58" opacity=".5"/>
+  <circle cx="929" cy="531" r="2.2" fill="#c49a58" opacity=".52"/>
+
+  <!-- cometa -->
+  <path d="M72 96C151 137 194 181 258 221" stroke="#c49a58" stroke-width="1.7" stroke-linecap="round" opacity=".34" stroke-dasharray="1 8"/>
+  <use href="#p1Spark" transform="translate(263 223) scale(.4)" fill="#c49a58" opacity=".68"/>
+
+  <!-- pequeno asteroide distante -->
+  <g opacity=".78">
+    <ellipse cx="848" cy="263" rx="42" ry="34" fill="url(#p1Asteroid)" transform="rotate(-18 848 263)"/>
+    <ellipse cx="848" cy="263" rx="63" ry="17" fill="none" stroke="#c49a58" stroke-width="1" opacity=".34" transform="rotate(-18 848 263)"/>
+    <circle cx="835" cy="254" r="5" fill="#f7dce8" opacity=".6"/>
+    <circle cx="857" cy="274" r="3" fill="#8b5875" opacity=".3"/>
+  </g>
+
+  <!-- luz e órbita do planeta principal -->
+  <circle cx="500" cy="634" r="330" fill="url(#p1Halo)" opacity=".73"/>
+  <ellipse cx="500" cy="650" rx="338" ry="78" fill="none" stroke="#c49a58" stroke-width="1.4" opacity=".36" stroke-dasharray="1 9" transform="rotate(-7 500 650)"/>
+  <ellipse cx="500" cy="650" rx="270" ry="55" fill="none" stroke="#b86b96" stroke-width="1" opacity=".18" transform="rotate(-7 500 650)"/>
+
+  <!-- planeta -->
+  <circle cx="500" cy="650" r="205" fill="url(#p1Planet)"/>
+  <g clip-path="url(#p1PlanetClip)">
+    <g filter="url(#p1Wash)">
+      <ellipse cx="402" cy="563" rx="112" ry="58" fill="#fff5f8" opacity=".45"/>
+      <ellipse cx="615" cy="685" rx="145" ry="76" fill="#945a79" opacity=".24"/>
+      <ellipse cx="441" cy="790" rx="148" ry="70" fill="#824e6d" opacity=".26"/>
+      <ellipse cx="596" cy="532" rx="92" ry="44" fill="#f9e4ec" opacity=".3"/>
+    </g>
+    <path d="M302 626C356 610 395 622 443 634C491 647 526 624 557 630C605 640 636 666 706 654" stroke="#925a79" stroke-width="1.8" opacity=".3" stroke-linecap="round"/>
+    <path d="M330 696C392 673 449 693 511 703C572 713 640 688 681 704" stroke="#f7dce8" stroke-width="2" opacity=".28" stroke-linecap="round"/>
+    <g opacity=".44">
+      <ellipse cx="633" cy="576" rx="31" ry="12" fill="#8d5675" transform="rotate(9 633 576)"/>
+      <ellipse cx="383" cy="728" rx="21" ry="8" fill="#a96b8b" transform="rotate(-7 383 728)"/>
+      <ellipse cx="550" cy="795" rx="37" ry="13" fill="#7d4b67" opacity=".56" transform="rotate(-4 550 795)"/>
+    </g>
+  </g>
+  <circle cx="500" cy="650" r="205" stroke="#915773" stroke-width="1.4" opacity=".4"/>
+  <path d="M312 597C343 488 429 446 500 445C570 444 656 490 687 598" stroke="#fff9fb" stroke-width="2" opacity=".28" stroke-linecap="round"/>
+
+  <!-- vulcões -->
+  <g>
+    <path d="M342 502L371 466L401 501Z" fill="#9b5e7e"/>
+    <ellipse cx="371" cy="466" rx="12" ry="4.2" fill="#72445b"/>
+    <path d="M352 494C361 487 377 487 388 495" stroke="#f3c9da" stroke-width="1.4" opacity=".42"/>
+    <path d="M412 487L433 464L455 489Z" fill="#a36583"/>
+    <ellipse cx="433" cy="464" rx="8" ry="3" fill="#78485e"/>
+  </g>
+
+  <!-- brotinho de tulipa -->
+  <g>
+    <path d="M604 473C600 455 607 441 602 421" stroke="#829a88" stroke-width="3" stroke-linecap="round"/>
+    <path d="M604 449C590 447 583 438 582 428C595 427 603 435 605 444Z" fill="#8fa396"/>
+    <path d="M602 438C616 434 623 426 624 417C611 417 603 423 600 432Z" fill="#8fa396"/>
+    <path d="M601 428C598 421 596 414 598 408" stroke="#8fa396" stroke-width="1.7" stroke-linecap="round"/>
+    <g transform="translate(599 405)">
+      <path d="M-1 24C-13 23-21 11-20-3C-19-15-24-25-17-32C-9-23-5-9-4 3C-3 12-2 19-1 24Z" fill="#d987af"/>
+      <path d="M1 24C13 23 21 11 20-3C19-15 24-25 17-32C9-23 5-9 4 3C3 12 2 19 1 24Z" fill="#efafcb"/>
+      <path d="M0 25C-10 25-15 13-14 0C-13-14-7-26 0-34C7-26 13-14 14 0C15 13 10 25 0 25Z" fill="#b86b96"/>
+      <path d="M-1 24C-13 23-21 11-20-3C-19-15-24-25-17-32C-9-23-5-9-4 3C-3 12-2 19-1 24Z" stroke="#8e4d6b" stroke-width="1.2" opacity=".5"/>
+      <path d="M1 24C13 23 21 11 20-3C19-15 24-25 17-32C9-23 5-9 4 3C3 12 2 19 1 24Z" stroke="#8e4d6b" stroke-width="1.2" opacity=".42"/>
+      <path d="M0 25C-10 25-15 13-14 0C-13-14-7-26 0-34C7-26 13-14 14 0C15 13 10 25 0 25Z" stroke="#8e4d6b" stroke-width="1.3" opacity=".55"/>
+      <path d="M-4 21C-10 16-11 6-10-3C-9-12-5-22-1-28" stroke="#fff5f8" stroke-width="1.1" stroke-linecap="round" opacity=".45"/>
+    </g>
+    <path d="M608 463C613 456 620 456 626 460" stroke="#8fa396" stroke-width="1.4" opacity=".8"/>
+  </g>
+
+  <!-- pequena princesa -->
+  <g>
+    <ellipse cx="500" cy="451" rx="52" ry="9" fill="#74445c" opacity=".24" filter="url(#p1TinyBlur)"/>
+    <g transform="translate(500 351) scale(1.7)">
+      <!-- cabelo discreto atrás: copa e queda nas costas -->
+      <path d="M0-19C-10-21-18-15-19-7C-23 1-19 8-20 15C-22 23-17 30-19 38C-20 45-16 51-11 48C-7 54-2 50 0 46C4 52 10 52 12 45C19 47 21 39 18 33C23 25 18 19 20 12C23 4 19-3 20-9C19-16 10-21 0-19Z" fill="#8a1026"/>
+      <path d="M-15-5C-18 7-16 18-17 29C-18 37-16 45-12 48" fill="none" stroke="#5c0a18" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M15-5C18 7 16 18 17 29C18 37 16 43 12 45" fill="none" stroke="#b42840" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M-9-16C-4-19 4-19 9-15" fill="none" stroke="#d04b5c" stroke-width="1.2" opacity=".65" stroke-linecap="round"/>
+      <!-- pernas e sapatos -->
+      <path d="M-7 44L-11 58M7 44L11 58" stroke="#5d3044" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M-15 58C-12 58-9 58-6 58M9 58C12 58 15 58 18 58" stroke="#4a2836" stroke-width="3.4" stroke-linecap="round"/>
+      <!-- vestido ameixa -->
+      <path d="M-11 12C-15 17-16 24-15 30C-20 36-24 42-25 47C-13 50-5 51 3 50C12 49 20 47 24 44C23 39 19 33 14 29C15 22 14 15 11 11C4 7-4 7-11 12Z" fill="#7b4159"/>
+      <path d="M-10 13C-13 19-13 25-12 31C-16 37-19 42-20 46C-13 48-5 49 0 48C-2 39-2 27-1 17C-4 14-7 13-10 13Z" fill="#8e4f6a" opacity=".4"/>
+      <path d="M-15 30C-7 34 6 34 14 30" stroke="#efd7a3" stroke-width="1.3" opacity=".75"/>
+      <path d="M-25 47C-13 50-5 51 3 50C12 49 20 47 24 44" stroke="#5d3044" stroke-width="1" opacity=".4"/>
+      <!-- braços -->
+      <path d="M-14 19C-20 22-25 26-27 29M14 19C20 22 25 25 27 27" stroke="#7b4159" stroke-width="5.4" stroke-linecap="round"/>
+      <circle cx="-27" cy="29" r="2.6" fill="#f2cfb3"/>
+      <circle cx="27" cy="27" r="2.6" fill="#f2cfb3"/>
+      <!-- rosto sem feições -->
+      <path d="M-5 12C-5 16 5 16 5 12" fill="#f2cfb3"/>
+      <circle cx="0" cy="0" r="15" fill="#f2cfb3"/>
+      <!-- mechas finas caindo nos ombros -->
+      <path d="M-2-16C-8-16-13-12-14-7C-15-2-11 0-8-2C-6-4-5-8-2-10C1-12 4-12 6-11C5-14 2-16-2-16Z" fill="#8a1026"/>
+      <path d="M2-16C8-16 13-12 14-7C15-2 11 0 8-2C6-4 5-8 2-10C-1-12-4-12-6-11C-5-14-2-16 2-16Z" fill="#8a1026"/>
+      <!-- mechinhas da testa -->
+      <path d="M-7-15C-12-11-13-6-10-3C-8-1-6-4-5-7C-3-11 1-13 5-13C1-16-3-17-7-15Z" fill="url(#p1Hair)"/>
+      <path d="M-1-13C3-15 8-13 10-9C12-6 11-3 9-2C7-1 6-5 4-8C2-10 0-11-3-11Z" fill="url(#p1Hair)"/>
+      <path d="M-6-13C-2-15.5 2-15.5 6-13" stroke="#c43a52" stroke-width="1.1" stroke-linecap="round" opacity=".4"/>
+      <!-- pintinha discreta no canto esquerdo da bochecha -->
+      <circle cx="7.5" cy="6" r=".65" fill="#5e2b34" opacity=".8"/>
+      <!-- tiara dourada -->
+      <path d="M-7 -9C-4 -10.5 4 -10.5 7 -9" stroke="#efd7a3" stroke-width="1.7" stroke-linecap="round"/>
+      <path d="M-7 -9L-4.5 -13.5L-1.5 -10.5L0 -14.5L1.5 -10.5L4.5 -13.5L7 -9" stroke="#efd7a3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="-11.5" r="1.2" fill="#fff5f8" stroke="#c49a58" stroke-width=".4"/>
+    </g>
+  </g>
+
+  <!-- partículas próximas -->
+  <g fill="#fff9fb">
+    <circle cx="458" cy="315" r="2.2" opacity=".62"/>
+    <circle cx="552" cy="299" r="1.7" opacity=".5"/>
+    <circle cx="679" cy="380" r="2" opacity=".48"/>
+    <circle cx="348" cy="407" r="1.6" opacity=".42"/>
+  </g>
+  <use href="#p1Spark" transform="translate(614 290) scale(.33)" fill="#c49a58" opacity=".52"/>
+</svg>

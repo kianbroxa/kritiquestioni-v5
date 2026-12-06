@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" fill="none">
+  <title>A tulipa da recompensa</title>
+  <desc>Uma tulipa iluminada sob uma redoma de vidro, sobre um pequeno planeta cor-de-rosa, cercada por estrelas douradas.</desc>
+  <defs>
+    <radialGradient id="pfPlanet" cx="42%" cy="16%" r="84%">
+      <stop offset="0" stop-color="#fff7fa"/>
+      <stop offset=".35" stop-color="#f7dce8"/>
+      <stop offset=".7" stop-color="#dc95b4"/>
+      <stop offset="1" stop-color="#a05e7f"/>
+    </radialGradient>
+    <radialGradient id="pfHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff8eb" stop-opacity=".88"/>
+      <stop offset=".42" stop-color="#f7dce8" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#efafcb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pfGlass" x1="330" y1="0" x2="670" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff5f8" stop-opacity=".04"/>
+      <stop offset=".2" stop-color="#fffdfd" stop-opacity=".28"/>
+      <stop offset=".46" stop-color="#fff5f8" stop-opacity=".05"/>
+      <stop offset=".7" stop-color="#fffdfd" stop-opacity=".2"/>
+      <stop offset=".88" stop-color="#fff5f8" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#fffdfd" stop-opacity=".17"/>
+    </linearGradient>
+    <linearGradient id="pfStem" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#718a78"/>
+      <stop offset=".52" stop-color="#96ac99"/>
+      <stop offset="1" stop-color="#6d8775"/>
+    </linearGradient>
+    <filter id="pfWash" x="-28%" y="-28%" width="156%" height="156%">
+      <feTurbulence type="fractalNoise" baseFrequency=".011 .017" numOctaves="2" seed="61" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="pfSoft" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="25"/>
+    </filter>
+    <filter id="pfTulipGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
+    <filter id="pfTiny" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="pfPlanetClip"><circle cx="500" cy="930" r="330"/></clipPath>
+    <g id="pfSpark">
+      <path d="M0-12C1.4-3.8 3.8-1.4 12 0 3.8 1.4 1.4 3.8 0 12-1.4 3.8-3.8 1.4-12 0-3.8-1.4-1.4-3.8 0-12Z"/>
+    </g>
+    <g id="pfStar">
+      <path d="M0-5C.7-1.7 1.7-.7 5 0 1.7.7.7 1.7 0 5-.7 1.7-1.7.7-5 0-1.7-.7-.7-1.7 0-5Z"/>
+    </g>
+  </defs>
+
+  <!-- lavagens -->
+  <ellipse cx="786" cy="180" rx="258" ry="188" fill="#f7dce8" opacity=".82" filter="url(#pfWash)"/>
+  <ellipse cx="174" cy="669" rx="242" ry="246" fill="#f9e4ed" opacity=".87" filter="url(#pfWash)"/>
+  <ellipse cx="512" cy="525" rx="260" ry="280" fill="#fff8e9" opacity=".2" filter="url(#pfSoft)"/>
+  <ellipse cx="894" cy="735" rx="180" ry="155" fill="#efafcb" opacity=".15" filter="url(#pfWash)"/>
+
+  <!-- estrelas -->
+  <g fill="#c49a58">
+    <use href="#pfSpark" transform="translate(145 139) scale(.62)" opacity=".54"/>
+    <use href="#pfSpark" transform="translate(857 116) scale(.42)" opacity=".52"/>
+    <use href="#pfSpark" transform="translate(740 284) scale(.27)" opacity=".42"/>
+    <use href="#pfSpark" transform="translate(256 328) scale(.3)" opacity=".44"/>
+    <use href="#pfStar" transform="translate(328 187)" opacity=".42"/>
+    <use href="#pfStar" transform="translate(674 169)" opacity=".44"/>
+    <use href="#pfStar" transform="translate(905 442)" opacity=".38"/>
+    <use href="#pfStar" transform="translate(94 522)" opacity=".36"/>
+    <circle cx="233" cy="242" r="1.9" opacity=".4"/>
+    <circle cx="742" cy="100" r="1.7" opacity=".38"/>
+    <circle cx="902" cy="241" r="2.1" opacity=".42"/>
+    <circle cx="118" cy="748" r="1.7" opacity=".36"/>
+    <circle cx="590" cy="146" r="1.8" opacity=".38"/>
+  </g>
+  <g stroke="#c49a58" stroke-width="1.05" stroke-linecap="round" opacity=".3">
+    <path d="M145 139 213 190 267 151 328 187"/>
+    <path d="M674 169 742 100 807 139"/>
+  </g>
+  <circle cx="213" cy="190" r="1.9" fill="#c49a58" opacity=".44"/>
+  <circle cx="267" cy="151" r="1.6" fill="#c49a58" opacity=".42"/>
+  <circle cx="807" cy="139" r="1.9" fill="#c49a58" opacity=".44"/>
+
+  <!-- luz -->
+  <circle cx="500" cy="540" r="345" fill="url(#pfHalo)" opacity=".82"/>
+
+  <!-- pequeno planeta -->
+  <circle cx="500" cy="930" r="330" fill="url(#pfPlanet)"/>
+  <g clip-path="url(#pfPlanetClip)">
+    <g filter="url(#pfWash)">
+      <ellipse cx="360" cy="753" rx="191" ry="79" fill="#fff8fb" opacity=".38"/>
+      <ellipse cx="650" cy="873" rx="211" ry="94" fill="#8c5373" opacity=".22"/>
+      <ellipse cx="310" cy="918" rx="188" ry="82" fill="#794663" opacity=".18"/>
+    </g>
+    <path d="M178 757C280 725 371 743 461 759C554 775 640 749 742 763C803 771 854 781 900 772" stroke="#a56686" stroke-width="1.6" opacity=".23" stroke-linecap="round"/>
+    <path d="M181 845C296 809 405 829 516 840C628 851 731 829 849 841" stroke="#fff6f9" stroke-width="2.1" opacity=".22" stroke-linecap="round"/>
+  </g>
+  <circle cx="500" cy="930" r="330" stroke="#9c5e7c" stroke-width="1.3" opacity=".34"/>
+  <path d="M183 786C233 633 354 597 500 596C640 595 758 638 822 793" stroke="#fff9fb" stroke-width="2.2" opacity=".25" stroke-linecap="round"/>
+  <ellipse cx="500" cy="748" rx="418" ry="106" fill="none" stroke="#c49a58" stroke-width="1.3" opacity=".27" stroke-dasharray="1 9" transform="rotate(-3 500 748)"/>
+
+  <!-- brilho da tulipa -->
+  <ellipse cx="500" cy="540" rx="165" ry="220" fill="#f7dce8" opacity=".48" filter="url(#pfSoft)"/>
+
+  <!-- redoma -->
+  <path d="M330 728C330 412 402 209 500 209C598 209 670 412 670 728" fill="url(#pfGlass)" opacity=".94"/>
+  <path d="M360 708C370 435 431 265 500 223C569 265 630 435 640 708Z" fill="#fffdfd" opacity=".065"/>
+  <path d="M380 677C384 446 434 288 490 247C468 320 435 456 432 708C410 709 393 697 380 677Z" fill="#fffdfd" opacity=".075"/>
+  <path d="M330 728C330 412 402 209 500 209C598 209 670 412 670 728" stroke="#a96686" stroke-width="2.5" opacity=".24"/>
+  <path d="M330 728C330 412 402 209 500 209C598 209 670 412 670 728" stroke="#fffdfd" stroke-width="1.7" opacity=".85"/>
+  <path d="M383 691C382 438 432 280 492 233" stroke="#fffdfd" stroke-width="3.8" stroke-linecap="round" opacity=".56"/>
+  <path d="M361 626C373 428 426 306 477 260" stroke="#f7dce8" stroke-width="1.8" stroke-linecap="round" opacity=".64"/>
+  <path d="M637 646C625 447 576 301 526 254" stroke="#fffdfd" stroke-width="1.8" stroke-linecap="round" opacity=".31"/>
+  <path d="M405 366C426 303 458 261 491 243" stroke="#fffdfd" stroke-width="2.2" stroke-linecap="round" opacity=".26"/>
+  <ellipse cx="500" cy="207" rx="40" ry="8" fill="#fffdfd" fill-opacity=".1" stroke="#fffdfd" stroke-width="1.9" opacity=".72"/>
+  <path d="M500 198V179" stroke="#fffdfd" stroke-width="2.3" stroke-linecap="round" opacity=".66"/>
+  <circle cx="500" cy="173" r="7" fill="#f7dce8" opacity=".34" stroke="#fffdfd" stroke-width="1.3"/>
+  <path d="M338 712C350 512 407 294 497 219" stroke="#fffdfd" stroke-width="1.1" stroke-linecap="round" opacity=".23"/>
+
+  <!-- tulipa -->
+  <g>
+    <path d="M499 719C494 671 505 619 498 570" stroke="url(#pfStem)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M498 690C465 685 439 660 432 623C462 630 487 651 501 675Z" fill="#8fa396"/>
+    <path d="M500 664C522 653 540 630 546 600C520 608 503 628 497 648Z" fill="#96ac99"/>
+    <path d="M499 702C488 696 478 696 469 700C480 707 491 708 500 706Z" fill="#7d967f"/>
+    <path d="M496 684C478 674 461 656 449 636" stroke="#718b78" stroke-width="1.4" opacity=".56" stroke-linecap="round"/>
+    <path d="M503 660C517 648 529 632 539 614" stroke="#718b78" stroke-width="1.4" opacity=".56" stroke-linecap="round"/>
+    <path d="M496 684L489 679M510 638L517 632" stroke="#c49a58" stroke-width="2.1" stroke-linecap="round"/>
+
+    <g transform="translate(499 527) scale(1.05)">
+      <ellipse cx="0" cy="6" rx="76" ry="72" fill="#f7dce8" opacity=".48" filter="url(#pfTulipGlow)"/>
+      <path d="M-2 52C-28 51-45 32-44 6C-43-19-51-42-39-60C-24-43-15-17-11 6C-8 27-5 43-2 52Z" fill="#d987af"/>
+      <path d="M2 52C28 51 45 32 44 6C43-19 51-42 39-60C24-43 15-17 11 6C8 27 5 43 2 52Z" fill="#efafcb"/>
+      <path d="M0 55C-20 55-31 36-30 9C-29-20-16-47 0-66C16-47 29-20 30 9C31 36 20 55 0 55Z" fill="#b86b96"/>
+      <path d="M-2 52C-28 51-45 32-44 6C-43-19-51-42-39-60C-24-43-15-17-11 6C-8 27-5 43-2 52Z" stroke="#8e4d6b" stroke-width="1.4" opacity=".5"/>
+      <path d="M2 52C28 51 45 32 44 6C43-19 51-42 39-60C24-43 15-17 11 6C8 27 5 43 2 52Z" stroke="#8e4d6b" stroke-width="1.4" opacity=".42"/>
+      <path d="M0 55C-20 55-31 36-30 9C-29-20-16-47 0-66C16-47 29-20 30 9C31 36 20 55 0 55Z" stroke="#8e4d6b" stroke-width="1.5" opacity=".55"/>
+      <path d="M-9 43C-20 35-23 17-21 0C-19-18-12-36-3-50" stroke="#fff5f8" stroke-width="1.6" stroke-linecap="round" opacity=".42"/>
+      <path d="M10 42C20 33 22 17 20 1" stroke="#f7dce8" stroke-width="1.3" stroke-linecap="round" opacity=".6"/>
+      <path d="M-12 47C-2 51 8 51 17 45" stroke="#8e4d6b" stroke-width="1.1" stroke-linecap="round" opacity=".28"/>
+    </g>
+  </g>
+
+  <!-- reflexos e brilhos internos -->
+  <g fill="#fff9fb">
+    <circle cx="437" cy="352" r="2.1" opacity=".6"/>
+    <circle cx="574" cy="398" r="1.6" opacity=".52"/>
+    <circle cx="592" cy="573" r="1.7" opacity=".46"/>
+    <circle cx="415" cy="637" r="1.5" opacity=".4"/>
+  </g>
+  <use href="#pfSpark" transform="translate(579 302) scale(.29)" fill="#c49a58" opacity=".62"/>
+  <use href="#pfSpark" transform="translate(424 449) scale(.18)" fill="#c49a58" opacity=".48"/>
+
+  <!-- base da redoma -->
+  <ellipse cx="500" cy="728" rx="201" ry="33" fill="#9e6382" opacity=".27" filter="url(#pfTiny)"/>
+  <ellipse cx="500" cy="722" rx="189" ry="25" fill="#a96988"/>
+  <ellipse cx="500" cy="716" rx="189" ry="24" fill="#ca8cab"/>
+  <ellipse cx="500" cy="712" rx="180" ry="18" fill="#e7b2c9" opacity=".72"/>
+  <path d="M321 717C321 734 402 746 500 746C598 746 679 734 679 717" stroke="#8d5472" stroke-width="1.5" opacity=".34"/>
+  <path d="M326 716C326 730 404 741 500 741C596 741 674 730 674 716" stroke="#efd7a3" stroke-width="1.2" opacity=".52"/>
+  <circle cx="500" cy="723" r="10" fill="#efd7a3" opacity=".66"/>
+  <circle cx="500" cy="723" r="3.5" fill="#b98742" opacity=".58"/>
+
+  <!-- pétalas e poeira estelar -->
+  <g>
+    <path d="M704 295C714 285 725 286 730 294C723 303 711 305 704 295Z" fill="#efafcb" opacity=".66" transform="rotate(18 717 295)"/>
+    <path d="M276 376C286 366 297 367 302 375C295 384 283 386 276 376Z" fill="#e3a0bc" opacity=".52" transform="rotate(-24 289 376)"/>
+    <path d="M744 564C753 555 763 556 767 563C761 571 750 573 744 564Z" fill="#f2bfd3" opacity=".55" transform="rotate(31 756 564)"/>
+    <path d="M246 541C253 534 261 535 264 541C259 547 251 549 246 541Z" fill="#efafcb" opacity=".44" transform="rotate(-18 255 541)"/>
+  </g>
+  <g fill="#fff9fb">
+    <circle cx="374" cy="285" r="1.8" opacity=".44"/>
+    <circle cx="626" cy="250" r="1.5" opacity=".4"/>
+    <circle cx="712" cy="475" r="1.6" opacity=".36"/>
+    <circle cx="331" cy="669" r="1.4" opacity=".38"/>
+    <circle cx="678" cy="671" r="1.3" opacity=".34"/>
+  </g>
+  <use href="#pfSpark" transform="translate(804 366) scale(.24)" fill="#efd7a3" opacity=".56"/>
+</svg>

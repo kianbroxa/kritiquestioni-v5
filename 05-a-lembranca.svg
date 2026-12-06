@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" fill="none">
+  <title>Uma lembrança da pequena viagem</title>
+  <desc>A pequena princesa, de costas, diante de um céu estrelado, um pequeno avião e uma estrela luminosa, no alto de um planeta rosado.</desc>
+  <defs>
+    <radialGradient id="p5Planet" cx="42%" cy="3%" r="86%">
+      <stop offset="0" stop-color="#fff6f9"/>
+      <stop offset=".2" stop-color="#f7dce8"/>
+      <stop offset=".53" stop-color="#e6a7c2"/>
+      <stop offset=".82" stop-color="#c6789c"/>
+      <stop offset="1" stop-color="#9d5979"/>
+    </radialGradient>
+    <radialGradient id="p5Halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f7dce8" stop-opacity=".8"/>
+      <stop offset=".62" stop-color="#efafcb" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#efafcb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p5StarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff9e9" stop-opacity=".95"/>
+      <stop offset=".36" stop-color="#f7dfae" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#efc88e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p5Hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b42840"/>
+      <stop offset=".55" stop-color="#8a1026"/>
+      <stop offset="1" stop-color="#5c0a18"/>
+    </linearGradient>
+    <filter id="p5Wash" x="-28%" y="-28%" width="156%" height="156%">
+      <feTurbulence type="fractalNoise" baseFrequency=".011 .018" numOctaves="2" seed="55" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="13" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="p5Soft" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="p5StarBlur" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="p5Tiny" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="p5PlanetClip">
+      <circle cx="500" cy="1080" r="570"/>
+    </clipPath>
+    <g id="p5Spark">
+      <path d="M0-12C1.4-3.8 3.8-1.4 12 0 3.8 1.4 1.4 3.8 0 12-1.4 3.8-3.8 1.4-12 0-3.8-1.4-1.4-3.8 0-12Z"/>
+    </g>
+    <g id="p5Star">
+      <path d="M0-5C.7-1.7 1.7-.7 5 0 1.7.7.7 1.7 0 5-.7 1.7-1.7.7-5 0-1.7-.7-.7-1.7 0-5Z"/>
+    </g>
+  </defs>
+
+  <!-- lavagens do céu -->
+  <ellipse cx="807" cy="139" rx="270" ry="183" fill="#f7dce8" opacity=".82" filter="url(#p5Wash)"/>
+  <ellipse cx="139" cy="546" rx="247" ry="237" fill="#f9e4ed" opacity=".78" filter="url(#p5Wash)"/>
+  <ellipse cx="538" cy="522" rx="310" ry="250" fill="#fff5f8" opacity=".3" filter="url(#p5Soft)"/>
+  <ellipse cx="876" cy="656" rx="182" ry="148" fill="#efafcb" opacity=".15" filter="url(#p5Wash)"/>
+
+  <!-- estrelas -->
+  <g fill="#c49a58">
+    <use href="#p5Spark" transform="translate(131 120) scale(.7)" opacity=".58"/>
+    <use href="#p5Spark" transform="translate(874 108) scale(.44)" opacity=".52"/>
+    <use href="#p5Spark" transform="translate(613 106) scale(.34)" opacity=".5"/>
+    <use href="#p5Spark" transform="translate(892 383) scale(.3)" opacity=".44"/>
+    <use href="#p5Spark" transform="translate(199 344) scale(.32)" opacity=".43"/>
+    <use href="#p5Star" transform="translate(328 152)" opacity=".4"/>
+    <use href="#p5Star" transform="translate(739 137)" opacity=".46"/>
+    <use href="#p5Star" transform="translate(463 217)" opacity=".36"/>
+    <use href="#p5Star" transform="translate(945 260)" opacity=".4"/>
+    <use href="#p5Star" transform="translate(88 455)" opacity=".38"/>
+    <circle cx="234" cy="246" r="1.9" opacity=".4"/>
+    <circle cx="542" cy="147" r="1.8" opacity=".42"/>
+    <circle cx="804" cy="237" r="2.1" opacity=".35"/>
+    <circle cx="116" cy="631" r="1.6" opacity=".36"/>
+    <circle cx="916" cy="536" r="1.8" opacity=".34"/>
+  </g>
+
+  <!-- constelação / caminho de migalhas de estrelas -->
+  <g>
+    <path d="M393 610C456 578 518 552 578 544C620 538 659 531 690 507" stroke="#c49a58" stroke-width="1.3" stroke-linecap="round" opacity=".4" stroke-dasharray="1 10"/>
+    <circle cx="393" cy="610" r="2.2" fill="#c49a58" opacity=".55"/>
+    <circle cx="469" cy="574" r="1.9" fill="#c49a58" opacity=".55"/>
+    <circle cx="578" cy="544" r="2.4" fill="#c49a58" opacity=".65"/>
+    <circle cx="651" cy="529" r="1.8" fill="#c49a58" opacity=".5"/>
+    <use href="#p5Spark" transform="translate(469 574) scale(.21)" fill="#efd7a3" opacity=".6"/>
+    <use href="#p5Spark" transform="translate(651 529) scale(.17)" fill="#efd7a3" opacity=".55"/>
+  </g>
+
+  <!-- lua -->
+  <g opacity=".72">
+    <circle cx="187" cy="183" r="56" fill="#f4ddbe"/>
+    <circle cx="210" cy="166" r="52" fill="#fae8f0"/>
+    <path d="M143 204C158 238 191 252 219 239" stroke="#efd7a3" stroke-width="1.3" stroke-linecap="round" opacity=".4"/>
+  </g>
+
+  <!-- avião -->
+  <g>
+    <path d="M884 240C829 249 786 254 744 267" stroke="#a76684" stroke-width="1.2" stroke-linecap="round" opacity=".35" stroke-dasharray="1 7"/>
+    <g transform="translate(738 258) rotate(-7)">
+      <path d="M-48 8C-30 3-8 0 20 0C38 0 53 2 63 7C48 11 35 13 20 13C-7 13-30 12-48 8Z" fill="#805168"/>
+      <path d="M-8 1L-18-17L-6-16L10 1Z" fill="#805168"/>
+      <path d="M-10 11L-20 22L-8 21L8 12Z" fill="#805168"/>
+      <path d="M18 1L38-12L46-10L33 2Z" fill="#805168"/>
+      <path d="M18 11L38 20L46 18L33 11Z" fill="#805168"/>
+      <path d="M-49 8L-54 3L-66 4L-57 9L-66 15L-54 14L-48 9Z" fill="#805168" opacity=".9"/>
+      <path d="M58 6L68 3M58 9L68 12" stroke="#805168" stroke-width="1.5" stroke-linecap="round" opacity=".58"/>
+      <circle cx="14" cy="7" r="2.5" fill="#f7dce8" opacity=".7"/>
+    </g>
+    <use href="#p5Spark" transform="translate(902 235) scale(.27)" fill="#c49a58" opacity=".58"/>
+  </g>
+
+  <!-- estrela luminosa -->
+  <g>
+    <circle cx="706" cy="414" r="116" fill="url(#p5StarGlow)" opacity=".8"/>
+    <circle cx="706" cy="414" r="46" fill="#fff6dc" opacity=".32" filter="url(#p5StarBlur)"/>
+    <path d="M706 338C713 382 738 407 782 414C738 421 713 446 706 490C699 446 674 421 630 414C674 407 699 382 706 338Z" fill="#f8e4b5" opacity=".95"/>
+    <path d="M706 363C711 395 725 409 757 414C725 419 711 433 706 465C701 433 687 419 655 414C687 409 701 395 706 363Z" fill="#fffaf0"/>
+    <circle cx="706" cy="414" r="9" fill="#fffdf5"/>
+    <circle cx="706" cy="414" r="63" stroke="#efd7a3" stroke-width="1" opacity=".37"/>
+    <use href="#p5Spark" transform="translate(608 352) scale(.21)" fill="#efd7a3" opacity=".55"/>
+    <use href="#p5Spark" transform="translate(797 468) scale(.16)" fill="#efd7a3" opacity=".48"/>
+  </g>
+
+  <!-- planeta / horizonte -->
+  <circle cx="500" cy="1080" r="570" fill="url(#p5Planet)"/>
+  <g clip-path="url(#p5PlanetClip)">
+    <g filter="url(#p5Wash)">
+      <ellipse cx="392" cy="626" rx="230" ry="60" fill="#fff6f9" opacity=".36"/>
+      <ellipse cx="735" cy="791" rx="220" ry="84" fill="#8f5575" opacity=".2"/>
+      <ellipse cx="246" cy="851" rx="235" ry="103" fill="#7f4a69" opacity=".23"/>
+    </g>
+    <path d="M-40 575C103 548 220 555 340 580C454 603 559 599 664 576C777 551 881 551 1040 583" stroke="#a76586" stroke-width="1.7" opacity=".24" stroke-linecap="round"/>
+    <path d="M-20 663C96 625 202 634 306 654C425 677 524 671 623 645C731 617 849 619 1020 655" stroke="#fff6f9" stroke-width="2.2" opacity=".24" stroke-linecap="round"/>
+    <path d="M-30 735C95 698 204 704 311 724C431 746 542 742 648 715C756 687 862 692 1030 722" stroke="#8d5473" stroke-width="1.5" opacity=".18" stroke-linecap="round"/>
+    <g opacity=".18">
+      <ellipse cx="612" cy="700" rx="50" ry="15" fill="#7d4967" transform="rotate(-4 612 700)"/>
+      <ellipse cx="287" cy="792" rx="42" ry="13" fill="#733f5c" transform="rotate(7 287 792)"/>
+      <ellipse cx="792" cy="851" rx="68" ry="20" fill="#6f3d58" transform="rotate(-3 792 851)"/>
+    </g>
+  </g>
+  <circle cx="500" cy="1080" r="570" stroke="#9d617e" stroke-width="1.4" opacity=".38"/>
+  <path d="M-20 566C133 524 282 524 414 550C545 576 659 582 786 554C883 533 960 529 1020 544" stroke="#fffafb" stroke-width="2.2" opacity=".26" stroke-linecap="round"/>
+  <circle cx="666" cy="552" r="265" fill="url(#p5Halo)" opacity=".58"/>
+
+  <!-- pequena princesa, de costas -->
+  <g>
+    <ellipse cx="336" cy="549" rx="57" ry="9" fill="#6e3e58" opacity=".25" filter="url(#p5Tiny)"/>
+    <!-- pernas e sapatos -->
+    <path d="M321 526L316 546M346 526L351 546" stroke="#5d3044" stroke-width="8" stroke-linecap="round"/>
+    <path d="M308 546C315 544 321 545 325 548M342 548C349 545 355 545 361 547" stroke="#4a2836" stroke-width="4" stroke-linecap="round"/>
+    <!-- vestido ameixa -->
+    <path d="M318 465C310 484 306 512 313 532C325 538 344 538 356 532C362 512 358 484 350 465C340 458 328 458 318 465Z" fill="#7b4159"/>
+    <path d="M320 468C314 488 312 512 317 530C323 533 330 535 336 535C330 514 330 490 334 470C330 466 325 466 320 468Z" fill="#8e4f6a" opacity=".4"/>
+    <path d="M314 514C325 518 345 518 355 514" stroke="#efd7a3" stroke-width="1.5" stroke-linecap="round" opacity=".75"/>
+    <path d="M322 521C326 528 326 533 324 537M342 521C340 528 340 533 342 537" stroke="#5d3044" stroke-width="1" stroke-linecap="round" opacity=".45"/>
+    <path d="M313 532C325 538 344 538 356 532" stroke="#5d3044" stroke-width="1.1" opacity=".4"/>
+    <!-- cabelo discreto visto de costas, até a metade das costas -->
+    <path d="M334 418C321 416 312 426 310 439C306 450 312 460 309 471C306 481 312 490 309 500C307 509 314 517 321 512C326 520 333 515 335 510C340 518 347 515 348 509C356 514 362 506 357 497C363 488 357 478 359 468C362 456 357 447 358 438C356 425 347 417 334 418Z" fill="#8a1026"/>
+    <path d="M320 445C316 459 321 470 316 483C313 493 318 501 316 508" stroke="#5c0a18" stroke-width="1.3" fill="none" opacity=".35" stroke-linecap="round"/>
+    <path d="M349 444C353 457 347 471 352 482C355 492 350 500 353 506" stroke="#5c0a18" stroke-width="1.3" fill="none" opacity=".35" stroke-linecap="round"/>
+    <!-- braços -->
+    <path d="M319 482C307 490 299 502 297 514" stroke="#7b4159" stroke-width="7.3" stroke-linecap="round"/>
+    <path d="M352 482C364 470 368 456 366 442" stroke="#7b4159" stroke-width="7.1" stroke-linecap="round"/>
+    <path d="M297 514C294 518 295 522 299 524" stroke="#f2cfb3" stroke-width="4.4" stroke-linecap="round"/>
+    <path d="M366 442C366 437 362 434 358 435" stroke="#f2cfb3" stroke-width="4.1" stroke-linecap="round"/>
+    <!-- cabeça e nuca -->
+    <circle cx="334" cy="444" r="22" fill="#8a1026"/>
+    <path d="M314 444C316 426 324 418 334 418C345 416 354 426 354 444C348 434 342 431 334 434C326 431 320 434 314 444Z" fill="url(#p5Hair)"/>
+    <path d="M320 434C326 426 334 424 342 430" stroke="#c43a52" stroke-width="1.3" stroke-linecap="round" opacity=".4"/>
+    <!-- tiara vista de costas -->
+    <path d="M311 424C320 418 348 418 357 424" stroke="#efd7a3" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M316 421L320 414L326 420L332 413L338 420L344 414L348 421" stroke="#efd7a3" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="332" cy="424" r="2" fill="#fff5f8" stroke="#c49a58" stroke-width=".6"/>
+  </g>
+
+  <!-- pequena tulipa na lembrança -->
+  <g opacity=".9">
+    <path d="M814 610C810 591 817 576 812 557" stroke="#839a88" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M813 590C798 587 790 578 789 567C802 566 811 574 814 584Z" fill="#8fa396"/>
+    <path d="M812 579C826 574 833 565 834 555C821 555 813 562 810 571Z" fill="#8fa396"/>
+    <g transform="translate(811 546)">
+      <path d="M-1 21C-11 20-18 10-17-3C-16-13-21-22-15-28C-8-20-4-8-3 3C-2 10-2 17-1 21Z" fill="#d987af"/>
+      <path d="M1 21C11 20 18 10 17-3C16-13 21-22 15-28C8-20 4-8 3 3C2 10 2 17 1 21Z" fill="#efafcb"/>
+      <path d="M0 22C-9 22-13 11-12 0C-11-12-6-23 0-30C6-23 11-12 12 0C13 11 9 22 0 22Z" fill="#b86b96"/>
+      <path d="M-1 21C-11 20-18 10-17-3C-16-13-21-22-15-28C-8-20-4-8-3 3C-2 10-2 17-1 21Z" stroke="#8e4d6b" stroke-width="1.1" opacity=".48"/>
+      <path d="M1 21C11 20 18 10 17-3C16-13 21-22 15-28C8-20 4-8 3 3C2 10 2 17 1 21Z" stroke="#8e4d6b" stroke-width="1.1" opacity=".4"/>
+      <path d="M0 22C-9 22-13 11-12 0C-11-12-6-23 0-30C6-23 11-12 12 0C13 11 9 22 0 22Z" stroke="#8e4d6b" stroke-width="1.2" opacity=".55"/>
+      <path d="M-3 18C-9 14-10 5-9-3C-8-11-5-19-1-25" stroke="#fff5f8" stroke-width="1" stroke-linecap="round" opacity=".42"/>
+    </g>
+  </g>
+
+  <!-- poeira de estrelas na colina -->
+  <g fill="#fff9fb">
+    <circle cx="432" cy="563" r="1.8" opacity=".55"/>
+    <circle cx="268" cy="589" r="1.5" opacity=".42"/>
+    <circle cx="901" cy="513" r="1.6" opacity=".38"/>
+    <circle cx="183" cy="600" r="1.4" opacity=".36"/>
+    <circle cx="532" cy="521" r="1.5" opacity=".42"/>
+  </g>
+  <use href="#p5Spark" transform="translate(257 425) scale(.22)" fill="#efd7a3" opacity=".58"/>
+</svg>
+
+
