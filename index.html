@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f7dce8">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="KritiquestionI 5.4 — O Pequeno Príncipe. Uma pequena viagem feita de estrelas, tulipas e tudo o que só se vê com o coração.">
+  <title>KritiquestionI 5.4 — O Pequeno Príncipe</title>
+
+  <link rel="icon" href="assets/KritiquestionI.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="sky__wash sky__wash--one"></div>
+    <div class="sky__wash sky__wash--two"></div>
+    <div class="sky__wash sky__wash--three"></div>
+    <svg class="sky__orbits" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <g fill="none" stroke="#b86b96" stroke-width="1">
+        <ellipse cx="1180" cy="220" rx="330" ry="112" opacity=".16" transform="rotate(-18 1180 220)"/>
+        <ellipse cx="1180" cy="220" rx="250" ry="84" opacity=".11" transform="rotate(-18 1180 220)"/>
+        <ellipse cx="220" cy="760" rx="290" ry="95" opacity=".12" transform="rotate(15 220 760)"/>
+      </g>
+      <g fill="#c69a59">
+        <circle cx="945" cy="338" r="2.4" opacity=".55"/>
+        <circle cx="1411" cy="132" r="1.8" opacity=".45"/>
+        <circle cx="86" cy="665" r="2" opacity=".4"/>
+      </g>
+    </svg>
+    <div id="starField" class="star-field"></div>
+    <div class="petal petal--one"></div>
+    <div class="petal petal--two"></div>
+    <div class="petal petal--three"></div>
+  </div>
+
+  <header class="masthead">
+    <a class="brand" href="#viagem" data-home aria-label="KritiquestionI — voltar ao início da história">
+      <img src="assets/KritiquestionI.png" alt="KritiquestionI" width="405" height="125">
+    </a>
+
+    <div class="masthead__side">
+      <div class="edition">
+        <span class="edition__name">Little Prince Edition</span>
+        <span class="edition__detail">para Iasmin · 5.4</span>
+      </div>
+
+      <div class="progress" aria-label="Progresso da história">
+        <span class="progress__count" id="progressCount">01 / 05</span>
+        <ol class="progress__track" id="progressTrack" aria-hidden="true">
+          <li class="progress__step is-current"></li>
+          <li class="progress__step"></li>
+          <li class="progress__step"></li>
+          <li class="progress__step"></li>
+          <li class="progress__step"></li>
+        </ol>
+      </div>
+    </div>
+  </header>
+
+  <main id="story" class="story" aria-live="polite">
+    <noscript>
+      <section class="no-script">
+        <h1>KritiquestionI 5.4</h1>
+        <p>Ative o JavaScript para abrir esta pequena viagem.</p>
+      </section>
+    </noscript>
+  </main>
+
+  <footer class="site-foot">
+    <span class="site-foot__brand">Developed by Kauan Technologies<sup>®</sup></span>
+    <span class="site-foot__star" aria-hidden="true">✦</span>
+    <span class="site-foot__edition">KritiquestionI · Little Prince Edition · versão 5.4</span>
+  </footer>
+
+  <div id="voyage" class="voyage" hidden aria-hidden="true">
+    <div class="voyage__sky">
+      <div class="voyage__stars" id="voyageStars"></div>
+      <div class="voyage__moon" aria-hidden="true"></div>
+      <div class="voyage__scene" aria-hidden="true">
+        <svg class="voyage__art" viewBox="0 0 360 300" focusable="false">
+          <defs>
+            <radialGradient id="travelPlanet" cx="38%" cy="28%" r="75%">
+              <stop offset="0" stop-color="#f7dce8"/>
+              <stop offset=".62" stop-color="#e5a5c3"/>
+              <stop offset="1" stop-color="#b86b96"/>
+            </radialGradient>
+            <linearGradient id="travelHair" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#b42840"/>
+              <stop offset=".55" stop-color="#8a1026"/>
+              <stop offset="1" stop-color="#5c0a18"/>
+            </linearGradient>
+            <filter id="travelWash" x="-20%" y="-20%" width="140%" height="140%">
+              <feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="6" result="noise"/>
+              <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+            <filter id="travelGlow" x="-70%" y="-70%" width="240%" height="240%">
+              <feGaussianBlur stdDeviation="20"/>
+            </filter>
+            <clipPath id="travelClip"><circle cx="180" cy="246" r="88"/></clipPath>
+          </defs>
+
+          <ellipse cx="180" cy="250" rx="158" ry="34" fill="#b86b96" opacity=".14" filter="url(#travelGlow)"/>
+          <ellipse cx="180" cy="250" rx="143" ry="34" fill="none" stroke="#c69a59" stroke-width="1.4" opacity=".42" stroke-dasharray="1 8" transform="rotate(-8 180 250)"/>
+          <circle cx="180" cy="246" r="88" fill="url(#travelPlanet)"/>
+          <g clip-path="url(#travelClip)" filter="url(#travelWash)">
+            <ellipse cx="139" cy="216" rx="45" ry="24" fill="#f7dce8" opacity=".6"/>
+            <ellipse cx="225" cy="270" rx="58" ry="30" fill="#995d7e" opacity=".26"/>
+            <ellipse cx="163" cy="300" rx="56" ry="25" fill="#a86788" opacity=".3"/>
+          </g>
+          <path d="M130 191c14-10 26-10 38 0" fill="none" stroke="#9d6383" stroke-width="1.8" opacity=".55" stroke-linecap="round"/>
+
+          <g class="voyage__princess">
+            <g class="voyage__hair voyage__hair--back"><g transform="translate(181 136)"><path d="M0-19C-10-21-18-15-19-7C-23 1-19 8-20 15C-22 23-17 30-19 38C-20 45-16 51-11 48C-7 54-2 50 0 46C4 52 10 52 12 45C19 47 21 39 18 33C23 25 18 19 20 12C23 4 19-3 20-9C19-16 10-21 0-19Z" fill="#8a1026"/><path d="M-15-5C-18 7-16 18-17 29C-18 37-16 45-12 48" fill="none" stroke="#5c0a18" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M15-5C18 7 16 18 17 29C18 37 16 43 12 45" fill="none" stroke="#b42840" stroke-width="1.5" opacity=".55" stroke-linecap="round"/><path d="M-9-16C-4-19 4-19 9-15" fill="none" stroke="#d04b5c" stroke-width="1.2" opacity=".65" stroke-linecap="round"/></g></g>
+            <path d="M174 179L170 193M188 179L194 193" stroke="#5d3044" stroke-width="6.5" stroke-linecap="round"/>
+            <path d="M166 194C169 194 172 194 175 194M190 194C193 194 196 194 199 194" stroke="#4a2836" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M170 146C166 151 165 158 166 165C162 171 160 177 160 181C168 184 176 185 184 184C192 183 198 181 201 179C200 174 198 168 195 164C196 157 195 150 192 146C185 142 177 142 170 146Z" fill="#7b4159"/>
+            <path d="M171 147C168 153 168 159 169 165C166 171 164 176 164 180C170 182 176 183 182 182C180 173 179 162 180 152C177 149 174 147 171 147Z" fill="#8e4f6a" opacity=".45"/>
+            <path d="M166 164C174 168 187 168 195 164" stroke="#efd7a3" stroke-width="1.2" opacity=".75"/>
+            <path d="M160 181C168 184 176 185 184 184C192 183 198 181 201 179" stroke="#5d3044" stroke-width=".9" opacity=".4"/>
+            <path d="M167 155C161 161 158 168 157 174" stroke="#7b4159" stroke-width="5" stroke-linecap="round"/>
+            <path d="M194 155C200 161 203 168 204 174" stroke="#7b4159" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="157" cy="174" r="2.2" fill="#f2cfb3"/>
+            <circle cx="204" cy="174" r="2.2" fill="#f2cfb3"/>
+            <circle cx="181" cy="136" r="15" fill="#f2cfb3"/>
+            <g class="voyage__hair voyage__hair--front"><g transform="translate(181 136)">
+              
+              
+              <path d="M-7-15C-12-11-13-6-10-3C-8-1-6-4-5-7C-3-11 1-13 5-13C1-16-3-17-7-15Z" fill="url(#travelHair)"/>
+              <path d="M-1-13C3-15 8-13 10-9C12-6 11-3 9-2C7-1 6-5 4-8C2-10 0-11-3-11Z" fill="url(#travelHair)"/>
+              <path d="M-6-13C-2-15.5 2-15.5 6-13" stroke="#c43a52" stroke-width="1.1" stroke-linecap="round" opacity=".4"/></g></g>
+            
+            <circle cx="188.5" cy="142" r=".65" fill="#5e2b34" opacity=".8"/>
+            <path d="M174 127C177 125.5 185 125.5 188 127" stroke="#efd7a3" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M174 127L176.5 122.5L179.5 125.5L181 121.5L182.5 125.5L185.5 122.5L188 127" stroke="#efd7a3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="181" cy="124.5" r="1.1" fill="#fff5f8" stroke="#c49a58" stroke-width=".4"/>
+          </g>
+
+          <g fill="#c69a59">
+            <path d="M53 96c1.2 4.8 3 6.6 7.8 7.8-4.8 1.2-6.6 3-7.8 7.8-1.2-4.8-3-6.6-7.8-7.8 4.8-1.2 6.6-3 7.8-7.8z"/>
+            <path d="M300 55c1 4 2.5 5.5 6.5 6.5-4 1-5.5 2.5-6.5 6.5-1-4-2.5-5.5-6.5-6.5 4-1 5.5-2.5 6.5-6.5z" opacity=".72"/>
+            <circle cx="79" cy="198" r="2"/>
+            <circle cx="300" cy="164" r="2.5"/>
+            <circle cx="247" cy="103" r="1.6" opacity=".7"/>
+            <circle cx="116" cy="58" r="1.7" opacity=".65"/>
+          </g>
+        </svg>
+      </div>
+      <div class="voyage__trail" aria-hidden="true"></div>
+      <p class="voyage__caption">atravessando um pequeno céu…</p>
+    </div>
+    <p class="sr-only" role="status">Seguindo para a próxima parte da história.</p>
+  </div>
+
+  <div id="srStatus" class="sr-only" aria-live="polite"></div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
